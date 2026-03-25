@@ -1,0 +1,28 @@
+name: Validate Plugin PR
+
+on:
+  pull_request:
+    paths:
+      - 'plugins/**'
+      - 'registry.json'
+
+jobs:
+  validate:
+    name: Validate plugin & registry
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate .prm files (format + manifest + plugin.js)
+        run: python tools/validate_prm.py plugins/
+
+      - name: Validate registry.json + SHA256
+        run: python tools/validate_registry.py
+
+      - name: Check for duplicate IDs
+        run: python tools/check_duplicates.py

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "fuel",
+    "label": "Prix Carburants",
+    "icon": "Fuel",
+    "color": "#3b82f6",
+    "description": "Prix des carburants en France en temps réel — données data.gouv.fr (mise à jour quotidienne).",
+    "version": "0.1.3",
+    "author": "Prisme Team",
+    "verified": true,
+    "prm_url": "https://raw.githubusercontent.com/Game-K-Hack/prisme-plugins/main/plugins/fuel.prm",
+    "sha256": "f56d4b327126bcd98a144d935feb50014316529b2b0b69f5fc8df5ade3f9f22d",
+    "repository": "https://github.com/Game-K-Hack/prisme-plugins",
+    "license": "MIT",
+    "tags": ["carburant", "transport", "économie", "data.gouv.fr"],
+    "min_prisme_version": "0.1.0"
+  }
+]
