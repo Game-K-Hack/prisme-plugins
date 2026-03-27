@@ -12,7 +12,232 @@
     "sha256": "f56d4b327126bcd98a144d935feb50014316529b2b0b69f5fc8df5ade3f9f22d",
     "repository": "https://github.com/Game-K-Hack/prisme-plugins",
     "license": "MIT",
-    "tags": ["carburant", "transport", "économie", "data.gouv.fr"],
+    "tags": [
+      "carburant",
+      "transport",
+      "économie",
+      "data.gouv.fr"
+    ],
+    "min_prisme_version": "0.1.0"
+  },
+  {
+    "id": "data_gouv_administratif",
+    "label": "Limites Administratives",
+    "icon": "MapPin",
+    "color": "#64748b",
+    "description": "Communes, départements, régions, IRIS, EPCI (data.gouv.fr)",
+    "version": "1.0.0",
+    "author": "Game-K-Hack",
+    "verified": false,
+    "prm_url": "https://raw.githubusercontent.com/Game-K-Hack/prisme-plugins/main/plugins/data_gouv_administratif.prm",
+    "sha256": "99acd8c1573e70aa673c047ab2726215ebee0c5279a1bc6f5bba1688b1cbf7ed",
+    "repository": "",
+    "license": "MIT",
+    "tags": [
+      "administration",
+      "communes",
+      "départements",
+      "régions",
+      "data.gouv.fr"
+    ],
+    "min_prisme_version": "0.1.0"
+  },
+  {
+    "id": "data_gouv_air_climat",
+    "label": "Air, Climat & Météo",
+    "icon": "Cloud",
+    "color": "#06b6d4",
+    "description": "Qualité de l'air, stations météo, émissions, zones à faibles émissions (data.gouv.fr)",
+    "version": "1.0.0",
+    "author": "Game-K-Hack",
+    "verified": false,
+    "prm_url": "https://raw.githubusercontent.com/Game-K-Hack/prisme-plugins/main/plugins/data_gouv_air_climat.prm",
+    "sha256": "2f044aa9c9c7d910456ab814e39b0aefbb95453ba4750b47286bd6f71607a5fa",
+    "repository": "",
+    "license": "MIT",
+    "tags": [
+      "air",
+      "climat",
+      "météo",
+      "émissions",
+      "data.gouv.fr"
+    ],
+    "min_prisme_version": "0.1.0"
+  },
+  {
+    "id": "data_gouv_culture",
+    "label": "Culture & Tourisme",
+    "icon": "Landmark",
+    "color": "#a855f7",
+    "description": "Monuments historiques, musées, festivals, randonnées (data.gouv.fr)",
+    "version": "1.0.0",
+    "author": "Game-K-Hack",
+    "verified": false,
+    "prm_url": "https://raw.githubusercontent.com/Game-K-Hack/prisme-plugins/main/plugins/data_gouv_culture.prm",
+    "sha256": "ea56514aa75792544aa6e6971c87e48650a1286dca687e71e2367f52ad0dd7dc",
+    "repository": "",
+    "license": "MIT",
+    "tags": [
+      "culture",
+      "tourisme",
+      "monuments",
+      "festivals",
+      "data.gouv.fr"
+    ],
+    "min_prisme_version": "0.1.0"
+  },
+  {
+    "id": "data_gouv_eau",
+    "label": "Eau & Hydrographie",
+    "icon": "Droplets",
+    "color": "#0ea5e9",
+    "description": "Cours d'eau, bassins versants, restrictions sécheresse, qualité de l'eau (data.gouv.fr)",
+    "version": "1.0.0",
+    "author": "Game-K-Hack",
+    "verified": false,
+    "prm_url": "https://raw.githubusercontent.com/Game-K-Hack/prisme-plugins/main/plugins/data_gouv_eau.prm",
+    "sha256": "057095583ca5cd9295091f7f077f66c5650146450ca2aee9b149f7a2c40bfd00",
+    "repository": "",
+    "license": "MIT",
+    "tags": [
+      "eau",
+      "hydrographie",
+      "sécheresse",
+      "qualité",
+      "data.gouv.fr"
+    ],
+    "min_prisme_version": "0.1.0"
+  },
+  {
+    "id": "data_gouv_energie",
+    "label": "Énergie",
+    "icon": "Zap",
+    "color": "#eab308",
+    "description": "Production électrique, éolien, solaire, biométhane, consommation (data.gouv.fr)",
+    "version": "1.0.0",
+    "author": "Game-K-Hack",
+    "verified": false,
+    "prm_url": "https://raw.githubusercontent.com/Game-K-Hack/prisme-plugins/main/plugins/data_gouv_energie.prm",
+    "sha256": "91b3880e8969699b11e13691c212d0165534b0a4ea3f87e93bdf66c9bcbc43dd",
+    "repository": "",
+    "license": "MIT",
+    "tags": [
+      "énergie",
+      "électricité",
+      "renouvelable",
+      "biométhane",
+      "data.gouv.fr"
+    ],
+    "min_prisme_version": "0.1.0"
+  },
+  {
+    "id": "data_gouv_environnement",
+    "label": "Environnement & Nature",
+    "icon": "TreePine",
+    "color": "#22c55e",
+    "description": "Biodiversité, espaces naturels, faune, flore, habitats (data.gouv.fr)",
+    "version": "1.0.0",
+    "author": "Game-K-Hack",
+    "verified": false,
+    "prm_url": "https://raw.githubusercontent.com/Game-K-Hack/prisme-plugins/main/plugins/data_gouv_environnement.prm",
+    "sha256": "70fda77d639e3caeed003d8ee659f8cc57839ab6ebad45a5f4419fe73bd7b7fa",
+    "repository": "",
+    "license": "MIT",
+    "tags": [
+      "environnement",
+      "biodiversité",
+      "nature",
+      "espaces naturels",
+      "data.gouv.fr"
+    ],
+    "min_prisme_version": "0.1.0"
+  },
+  {
+    "id": "data_gouv_risques",
+    "label": "Risques Naturels & Technologiques",
+    "icon": "AlertTriangle",
+    "color": "#ef4444",
+    "description": "PPR, zones inondables, aléas, risques technologiques (data.gouv.fr)",
+    "version": "1.0.0",
+    "author": "Game-K-Hack",
+    "verified": false,
+    "prm_url": "https://raw.githubusercontent.com/Game-K-Hack/prisme-plugins/main/plugins/data_gouv_risques.prm",
+    "sha256": "226a440d578ccf3f740e8de0c01f5e06f7ca6620907db17e8961de52ac0f23ef",
+    "repository": "",
+    "license": "MIT",
+    "tags": [
+      "risques",
+      "inondation",
+      "prévention",
+      "aléas",
+      "data.gouv.fr"
+    ],
+    "min_prisme_version": "0.1.0"
+  },
+  {
+    "id": "data_gouv_sante",
+    "label": "Santé & Accessibilité",
+    "icon": "HeartPulse",
+    "color": "#ec4899",
+    "description": "Établissements de santé, défibrillateurs, accessibilité (data.gouv.fr)",
+    "version": "1.0.0",
+    "author": "Game-K-Hack",
+    "verified": false,
+    "prm_url": "https://raw.githubusercontent.com/Game-K-Hack/prisme-plugins/main/plugins/data_gouv_sante.prm",
+    "sha256": "9a77ab7e623feda8654d0b881f18127e83d04190b48af50634f5ca43d8412784",
+    "repository": "",
+    "license": "MIT",
+    "tags": [
+      "santé",
+      "accessibilité",
+      "équipements",
+      "hôpitaux",
+      "data.gouv.fr"
+    ],
+    "min_prisme_version": "0.1.0"
+  },
+  {
+    "id": "data_gouv_transport",
+    "label": "Transport & Mobilité",
+    "icon": "Bus",
+    "color": "#3b82f6",
+    "description": "Transports en commun, pistes cyclables, bornes de recharge, stationnement (data.gouv.fr)",
+    "version": "1.0.0",
+    "author": "Game-K-Hack",
+    "verified": false,
+    "prm_url": "https://raw.githubusercontent.com/Game-K-Hack/prisme-plugins/main/plugins/data_gouv_transport.prm",
+    "sha256": "4584910e34d8d7a602570e65e99aa63410dd1b3603e758686ef0480122fb2055",
+    "repository": "",
+    "license": "MIT",
+    "tags": [
+      "transport",
+      "mobilité",
+      "vélo",
+      "recharge",
+      "data.gouv.fr"
+    ],
+    "min_prisme_version": "0.1.0"
+  },
+  {
+    "id": "data_gouv_urbanisme",
+    "label": "Urbanisme & Aménagement",
+    "icon": "Building",
+    "color": "#f59e0b",
+    "description": "Occupation du sol, PLU, cadastre, friches, bâtiments (data.gouv.fr)",
+    "version": "1.0.0",
+    "author": "Game-K-Hack",
+    "verified": false,
+    "prm_url": "https://raw.githubusercontent.com/Game-K-Hack/prisme-plugins/main/plugins/data_gouv_urbanisme.prm",
+    "sha256": "4e8ea6722e9fff73b56b8b2e4de55f2c4193e14bd32d6941dad8c03e65739243",
+    "repository": "",
+    "license": "MIT",
+    "tags": [
+      "urbanisme",
+      "cadastre",
+      "aménagement",
+      "PLU",
+      "data.gouv.fr"
+    ],
     "min_prisme_version": "0.1.0"
   }
 ]

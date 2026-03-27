@@ -12,6 +12,12 @@ Usage:
 
 import sys
 import os
+
+# Forcer UTF-8 sur Windows (cp1252 ne gère pas ✓, ✗, ─, etc.)
+if sys.stdout.encoding != 'utf-8':
+    sys.stdout.reconfigure(encoding='utf-8')  # type: ignore
+if sys.stderr.encoding != 'utf-8':
+    sys.stderr.reconfigure(encoding='utf-8')  # type: ignore
 import json
 import re
 import zipfile
@@ -362,8 +368,10 @@ class PrmValidator:
             return False
         self.ok('Magic number de fin : OK')
 
-        # Archive ZIP
-        zip_data = data[len(MAGIC_START):-len(MAGIC_END)]
+        # Le builder remplace les 2 octets "PK" (signature ZIP) par PRISME (6 octets),
+        # puis ajoute le footer. Pour reconstruire le ZIP il faut remettre "PK" devant.
+        footer_pos = data.rfind(MAGIC_END)
+        zip_data = b'PK' + data[len(MAGIC_START):footer_pos]
         try:
             zf = zipfile.ZipFile(io.BytesIO(zip_data))
         except zipfile.BadZipFile:

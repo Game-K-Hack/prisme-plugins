@@ -8,6 +8,12 @@ Usage:
 
 import sys, os, json, hashlib, shutil, re
 
+# Forcer UTF-8 sur Windows
+if sys.stdout.encoding != 'utf-8':
+    sys.stdout.reconfigure(encoding='utf-8')  # type: ignore
+if sys.stderr.encoding != 'utf-8':
+    sys.stderr.reconfigure(encoding='utf-8')  # type: ignore
+
 ROOT        = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REGISTRY    = os.path.join(ROOT, 'registry.json')
 PLUGINS_DIR = os.path.join(ROOT, 'plugins')
@@ -41,7 +47,7 @@ if not data.endswith(MAGIC_END):
 
 # Extraire le ZIP (entre les deux magic numbers)
 import zipfile, io
-zip_data = data[len(MAGIC_START):-len(MAGIC_END)]
+zip_data = b'PK' + data[len(MAGIC_START):-len(MAGIC_END)]
 
 try:
     zf = zipfile.ZipFile(io.BytesIO(zip_data))
@@ -59,10 +65,13 @@ if not plugin_id or not re.match(r'^[a-z][a-z0-9_]*$', plugin_id):
 # SHA256
 sha256 = hashlib.sha256(data).hexdigest()
 
-# Copier dans plugins/
+# Copier dans plugins/ (sauf si le fichier est déjà à destination)
 dest = os.path.join(PLUGINS_DIR, f'{plugin_id}.prm')
-shutil.copy2(prm_path, dest)
-print(f'✓ Copié → plugins/{plugin_id}.prm')
+if os.path.abspath(prm_path) != os.path.abspath(dest):
+    shutil.copy2(prm_path, dest)
+    print(f'✓ Copié → plugins/{plugin_id}.prm')
+else:
+    print(f'✓ Fichier déjà dans plugins/{plugin_id}.prm')
 
 # Lire registry existant
 with open(REGISTRY, encoding='utf-8') as f:
