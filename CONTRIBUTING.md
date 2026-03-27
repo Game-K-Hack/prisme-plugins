@@ -122,8 +122,7 @@ Le plugin est un objet JavaScript retourné par une IIFE :
 ### 4. Générer le .prm
 
 ```bash
-# Depuis le dossier Prisme
-python tools/build-prm.py mon-plugin/
+python tools/build_prm.py mon-plugin/
 ```
 
 Cela génère `mon-plugin.prm`.

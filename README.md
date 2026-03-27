@@ -21,7 +21,7 @@ Consultez [CONTRIBUTING.md](CONTRIBUTING.md) pour le guide complet.
 En résumé :
 ```bash
 # 1. Créez votre plugin avec les outils Prisme
-python tools/build-prm.py mon-plugin/
+python tools/build_prm.py mon-plugin/
 
 # 2. Forkez ce repo et ajoutez votre plugin
 python tools/add_plugin.py mon-plugin.prm
